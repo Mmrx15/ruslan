@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <!-- Tailwind CSS ni CDN dan yuklash -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter shriftini Google Fonts dan yuklash -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50%;
+            height: 3px;
+            background-color: #6366f1; /* Asosiy rang, Indigo-500 */
+            border-radius: 9999px;
+        }
+        .loading-spinner {
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid #fff;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-indigo-50 text-indigo-900 leading-relaxed antialiased">
+
+    <!-- Sarlavha va Navigatsiya -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-800">XALIKULOV RUSLAN</a>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#about" class="text-indigo-600 hover:text-indigo-800 transition-colors">Men Haqimda</a></li>
+                <!-- "Ko'nikmalar" bo'limi olib tashlandi -->
+                <li><a href="#projects" class="text-indigo-600 hover:text-indigo-800 transition-colors">Loyihalar</a></li>
+                <li><a href="#contact" class="text-indigo-600 hover:text-indigo-800 transition-colors">Aloqa</a></li>
+            </ul>
+            <!-- Mobil menyu tugmasi (Hamburger) -->
+            <button id="mobile-menu-button" class="md:hidden text-indigo-500 hover:text-indigo-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobil menyu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-2">
+            <ul class="flex flex-col items-center space-y-2">
+                <li><a href="#about" class="block py-2 text-indigo-600 hover:text-indigo-800 transition-colors">Men Haqimda</a></li>
+                <li><a href="#projects" class="block py-2 text-indigo-600 hover:text-indigo-800 transition-colors">Loyihalar</a></li>
+                <li><a href="#contact" class="block py-2 text-indigo-600 hover:text-indigo-800 transition-colors">Aloqa</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Bosh sahifa bo'limi -->
+        <section class="bg-indigo-900 text-white py-16 md:py-24 text-center" id="home">
+            <div class="container mx-auto px-4">
+               <!-- Dumaloq rasm va matn -->
+<div class="flex flex-col items-center">
+  <!-- Dumaloq rasm -->
+  <img src="./1.jpg" alt="Mening rasim"
+       class="w-40 h-40 rounded-full shadow-lg border-4 border-indigo-700 mb-6">
+
+ 
+
+ 
+  </a>
+</div>
+
+
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Salom, Men XALIKULOV RUSLAN</h1>
+                <p class="text-lg md:text-xl text-indigo-300 max-w-2xl mx-auto mb-8">Veb ilovalarni yaratuvchi fidokor Full-Stack dasturchisi. Keling, birgalikda ajoyib narsa quramiz.</p>
+                <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-8 rounded-full transition-colors duration-300 shadow-lg">Bog'lanish</a>
+            </div>
+        </section>
+
+        <!-- Men haqimda bo'limi -->
+        <section class="container mx-auto px-4 py-16 md:py-24" id="about">
+            <h2 class="text-3xl font-bold text-center section-title mx-auto mb-10">Men Haqimda</h2>
+            <div class="max-w-3xl mx-auto text-indigo-700">
+                <p class="mb-4">
+                    Men zamonaviy veb texnologiyalarida mustahkam asosga ega dasturiy ta'minot dasturchisiman. Mening sayohatim internetdagi narsalar qanday ishlashi haqidagi qiziqishdan boshlandi va tezda mustahkam va kengaytiriladigan ilovalarni yaratishga bo'lgan ehtirosga aylandi.
+                </p>
+                <p class="mb-4">
+                    Men front-end rivojlanishiga ixtisoslashganman, React va Vue.js kabi ramkalarni chuqur tushunaman. Back-endda esa Node.js da malakaga egaman va MongoDB va PostgreSQL kabi ma'lumotlar bazalari bilan ishlash tajribam bor. Men jamoaviy muhitda ishlashni yaxshi ko'raman va har doim yangi narsalarni o'rganishga intilaman.
+                </p>
+                <p>
+                    Kodlashdan tashqari, men sayohat qilishni, gitara chalishni va shahrimdagi yangi kafelarni kashf qilishni yoqtiraman. Men sog'lom ish-hayot balansi ijodiy va motivatsiyada qolishning kaliti deb hisoblayman.
+                </p>
+            </div>
+        </section>
+
+        <!-- Loyihalar bo'limi -->
+        <section class="container mx-auto px-4 py-16 md:py-24" id="projects">
+            <h2 class="text-3xl font-bold text-center section-title mx-auto mb-10">Mening Loyihalarim</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Loyiha kartasi 1 -->
+                <!-- Eslatma: To'liq kartani bosiladigan qilish uchun uni 'a' tegi bilan o'ralgan.
+                     "href" qiymatini loyiha sahifangiz havolasi bilan almashtiring. -->
+                <a href="#" class="block bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="./0.jpg" alt="Loyiha 1 eskizi" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-indigo-800">Birinchi Loyiha Sarlavhasi</h3>
+                        <p class="text-indigo-600 mb-4">Loyihangiz haqida qisqacha tavsif. Ishlatilgan texnologiyalar va u hal qilgan muammoni eslab o'ting. Bu o'z ishingizni namoyish qilish uchun ajoyib joy.</p>
+                    </div>
+                </a>
+                <!-- Loyiha kartasi 2 -->
+                <!-- Eslatma: "href" qiymatini loyiha sahifangiz havolasi bilan almashtiring. -->
+                <a href="#" class="block bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="./0.jpg" alt="Loyiha 2 eskizi" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-indigo-800">Ikkinchi Loyiha Sarlavhasi</h3>
+                        <p class="text-indigo-600 mb-4">Boshqa bir loyiha tavsifi. Asosiy xususiyatlarni va loyiha rivojlanishidagi o'rningizni ta'kidlang. Bu bo'limdan taassurot qoldirish uchun foydalaning.</p>
+                    </div>
+                </a>
+                <!-- Loyiha kartasi 3 -->
+                <!-- Eslatma: "href" qiymatini loyiha sahifangiz havolasi bilan almashtiring. -->
+                <a href="#" class="block bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="./0.jpg" alt="Loyiha 3 eskizi" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-indigo-800">Uchinchi Loyiha Sarlavhasi</h3>
+                        <p class="text-indigo-600 mb-4">Oxirgi loyiha tavsifi. Siz duch kelgan texnik qiyinchiliklarni va ularni qanday yengib o'tganingizni tushuntiring. Jonli demo yoki GitHub havolasini qo'shing.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Aloqa bo'limi -->
+        <section class="bg-indigo-900 text-white py-16 md:py-24" id="contact">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold section-title mx-auto mb-10 text-white">Men bilan Bog'laning</h2>
+                <p class="text-lg text-indigo-300 max-w-2xl mx-auto mb-8">
+                    Hozirda yangi imkoniyatlarga ochiqman. Menga elektron pochta orqali murojaat qilishdan yoki LinkedIn'da bog'lanishdan tortinmang. Sizdan eshitishdan xursand bo'laman!
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="mailto:youremail@example.com" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-8 rounded-full transition-colors duration-300 shadow-lg">
+                        Elektron Pochta Yuborish
+                    </a>
+                    <a href="#" class="bg-indigo-700 hover:bg-indigo-600 text-white font-semibold py-3 px-8 rounded-full transition-colors duration-300 shadow-lg">
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pastki qism -->
+    <footer class="bg-indigo-900 text-indigo-400 py-8 text-center">
+        <p>&copy; 2024 Sizning Ismingiz. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script>
+        // Navigatsiya havolalari uchun silliq aylantirish
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobil menyu almashtiruvchi
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Havola bosilganda mobil menyuni yopish
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Profil rasmini yaratish va ko'rsatish funksiyasi
+        async function generateProfileImage() {
+            const container = document.getElementById('profile-image-container');
+            const imageElement = document.getElementById('profile-image');
+            const spinner = document.getElementById('loading-spinner');
+
+            try {
+                // Yuklanish indikatorini ko'rsatish va rasmni yashirish
+                spinner.classList.remove('hidden');
+                imageElement.classList.add('opacity-0');
+
+                // Rasmni yaratish uchun API chaqiruvi
+                // Eslatma: Prompt API modeli uchun ingliz tilida bo'lishi kerak.
+                const payload = {
+                    instances: {
+                        prompt: "A professional headshot of a person with a friendly expression, smiling, in a modern, clean, photographic style. The background is a soft, blurred office environment. The person is dressed in a smart-casual shirt. Use a high-quality, realistic style. The image should be a close-up, focusing on the head and shoulders."
+                    },
+                    parameters: { "sampleCount": 1 }
+                };
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${apiKey}`;
+
+                let response;
+                let retryDelay = 1000; // 1 soniya
+                for (let i = 0; i < 3; i++) { // 3 martagacha qayta urinish
+                    try {
+                        response = await fetch(apiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+                        if (response.ok) {
+                            break; // Muvaffaqiyatli, siklni tark etish
+                        } else {
+                            // Server xatosi yoki tezlikni cheklashda qayta urinish
+                            if (response.status >= 500 || response.status === 429) {
+                                console.log(`Attempt ${i + 1} failed with status ${response.status}. Retrying in ${retryDelay / 1000}s...`);
+                                await new Promise(resolve => setTimeout(resolve, retryDelay));
+                                retryDelay *= 2; // Eksponensial orqaga qaytish
+                            } else {
+                                throw new Error(`API returned non-OK status: ${response.status}`);
+                            }
+                        }
+                    } catch (error) {
+                        console.error("Fetch xatosi:", error);
+                        await new Promise(resolve => setTimeout(resolve, retryDelay));
+                        retryDelay *= 2;
+                    }
+                }
+
+                if (!response || !response.ok) {
+                    throw new Error("Failed to fetch image after multiple retries.");
+                }
+
+                const result = await response.json();
+                const base64Data = result?.predictions?.[0]?.bytesBase64Encoded;
+
+                if (base64Data) {
+                    const imageUrl = `data:image/png;base64,${base64Data}`;
+                    imageElement.src = imageUrl;
+                    imageElement.onload = () => {
+                        spinner.classList.add('hidden');
+                        imageElement.classList.remove('opacity-0');
+                    };
+                } else {
+                    throw new Error("Image data not found in response.");
+                }
+
+            } catch (error) {
+                console.error("Rasmni yaratish yoki yuklashda xato:", error);
+                // Agar yaratish muvaffaqiyatsiz bo'lsa, joylashtiruvchi rasmga qaytish
+                imageElement.src = "https://placehold.co/400x400/6366f1/ffffff?text=Sizning+Rasmingiz";
+                imageElement.classList.remove('opacity-0');
+                spinner.classList.add('hidden');
+            }
+        }
+
+        window.onload = function () {
+            generateProfileImage();
+        };
+    </script>
+</body>
+</html>
